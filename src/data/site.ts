@@ -57,17 +57,10 @@ export const interests = [
 
 export const education = [
   {
-<<<<<<< HEAD
     degree: 'B.S. in Physics, minor in Mathematics (expected Dec. 2026)',
     school: 'University of Arizona',
     dates: '2026',
     note: 'Advisors: Prof. Tim Eifler, Arizona Cosmology Lab, and Dr. Chi-kwan Chan, EHT Collaboration'
-=======
-    degree: 'B.S. in Physics, minor in Mathematics (expected December 2026)',
-    school: 'University of Arizona',
-    dates: '2026',
-    note: 'Advisors: Prof. Tim Eifler, Arizona Cosmology Lab, and Prof. Chi-kwan Chan, EHT Collaboration'
->>>>>>> b0ea431b577de6c3574f71f03dfb3d6840a40357
   },
   {
     degree: 'Physics and Mathematics',

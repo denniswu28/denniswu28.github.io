@@ -5,11 +5,7 @@ title: Academic curriculum vitae
 summary: Four-page curriculum vitae covering education, cosmology research, publications, software, talks, teaching, and awards.
 status: published
 publishedAt: 2026-07-15
-<<<<<<< HEAD
 updatedAt: 2026-12-01
-=======
-updatedAt: 2026-11-27
->>>>>>> b0ea431b577de6c3574f71f03dfb3d6840a40357
 relatedIds: []
 externalLinks: []
 documentType: academic-cv
