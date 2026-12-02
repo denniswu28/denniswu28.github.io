@@ -19,7 +19,7 @@ const splitCitation = (citation: string) => {
   <div class="shell">
     <header class="page-intro">
       <h1>Research</h1>
-      <p class="lede">I work in observational cosmology. Most of my projects ask how a measurement limit, such as photometric-redshift error or a survey window, changes what a galaxy survey can measure. I build the simulations, pipelines and statistics needed to answer that.</p>
+      <p class="lede">I work in observational cosmology. Most of my projects ask how observational limitations, such as photometric-redshift errors or survey masks, affect what a galaxy survey can measure. I build the simulations, pipelines, and statistical tools needed to quantify and correct for them.</p>
       <div class="button-row">
         <a class="button" href={site.cv} target="_blank" rel="noopener">Academic CV (PDF)</a>
         <a class="button button-secondary" href={`mailto:${site.email}`}>Email</a>
@@ -27,7 +27,7 @@ const splitCitation = (citation: string) => {
       <nav class="toc" aria-label="On this page">
         <a href="#projects">Projects</a>
         <a href="#publications">Publications</a>
-        <a href="#talks">Talks</a>
+        <a href="#talks">Talks and workshops</a>
         <a href="#software">Software</a>
         <a href="#teaching">Teaching and outreach</a>
         <a href="#recognition">Awards</a>
@@ -48,7 +48,18 @@ const splitCitation = (citation: string) => {
             </p>
             {project.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
             {project.links.length > 0 && (
-              <p class="link-line">Code: {project.links.map((link) => <a href={link.href} target="_blank" rel="noopener">{link.label}</a>)}</p>
+              <p class="link-line">
+                Links:{' '}
+                {project.links.map((link, index) => {
+                  const external = link.href.startsWith('http');
+                  return (
+                    <>
+                      {index > 0 && ' · '}
+                      <a href={link.href} target={external ? '_blank' : undefined} rel={external ? 'noopener' : undefined}>{link.label}</a>
+                    </>
+                  );
+                })}
+              </p>
             )}
           </div>
           {project.figure && (
@@ -90,7 +101,7 @@ const splitCitation = (citation: string) => {
     </section>
 
     <section class="section" id="talks" aria-labelledby="talks-heading">
-      <h2 class="rule-heading" id="talks-heading">Talks</h2>
+      <h2 class="rule-heading" id="talks-heading">Talks and workshops</h2>
       <ul class="dated-list">
         {talks.map((talk) => (
           <li><span class="date-block">{talk.date}</span><div><strong>{talk.title}</strong><p>{talk.venue}</p></div></li>

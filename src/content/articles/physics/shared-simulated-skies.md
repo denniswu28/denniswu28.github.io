@@ -62,6 +62,6 @@ Large coordinated simulations expose operational constraints as well as statisti
 
 ## The important limitation
 
-No simulation is the sky. A result can be internally precise and still depend on assumptions in the galaxy population, instrument model, or image-processing chain. Simulation validation therefore needs two directions: verify that the pipeline recovers known simulated truth, and verify that the simulation resembles the real observations relevant to the intended measurement.
+No simulation is the sky. A result can be internally precise and still depend on assumptions in the galaxy population, instrument model, or image-processing chain. Validation therefore runs in two directions: verify that the pipeline recovers known simulated truth, and verify that the simulation resembles the real observations relevant to the intended measurement.
 
 The lasting value of a shared simulated sky is not that it predicts every detail. It gives multiple research teams a common, inspectable environment in which assumptions and failures can be located before they affect a real joint-survey result.

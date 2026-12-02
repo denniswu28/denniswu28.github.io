@@ -12,8 +12,8 @@ externalLinks:
     url: /data/historical-portfolio-equity-2025-08-28-to-2025-11-20.csv
 security: Aggregated U.S. small-cap equity positions
 thesisDate: 2025-08-28
-coreThesis: The surviving record documents a sequence of discretionary small-cap equity positions with explicit stop fields and staged entries and exits. It supports an outcome audit, but it does not contain enough contemporaneous narrative to reconstruct a security-level fundamental thesis.
-catalyst: No contemporaneous catalyst field exists in the supplied account snapshots or trade log; this case does not invent one after the fact.
+coreThesis: The surviving record documents a sequence of discretionary small-cap equity positions with explicit stop-loss levels and staged entries and exits. It supports an outcome audit, but it does not contain enough contemporaneous narrative to reconstruct a security-level fundamental thesis.
+catalyst: No contemporaneous catalyst record exists in the supplied account snapshots or trade log; this case does not invent one after the fact.
 variantView: No contemporaneous variant-view record was supplied. The public case therefore separates what the files demonstrate from what cannot be established.
 risks:
   - Small-cap securities can have material liquidity, spread, gap, and concentration risk.

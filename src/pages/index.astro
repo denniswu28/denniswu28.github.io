@@ -68,9 +68,9 @@ const links = [
     <div class="home-main">
       <section aria-labelledby="about-heading">
         <h2 class="rule-heading" id="about-heading">About</h2>
-        <p>I am a physics student at the University of Arizona, with a minor in mathematics. I work in the Arizona Cosmology Lab with Prof. Tim Eifler, and on data tools for Event Horizon Telescope simulations with Prof. Chi-kwan Chan. My current project tests when baryon acoustic oscillation reconstruction still improves distance measurements for galaxy samples with SPHEREx-like redshift errors.</p>
-        <p>I also work as a quantitative researcher and systematic trader at Qrigin Capital, where I build forecasting models, market simulators and monitoring for crypto markets.</p>
-        <p>Before Arizona, I studied physics and mathematics at Duke University and did research with Prof. Michael Troxel and Prof. Daniel Scolnic. In 2024 I spent a summer on the SPHEREx team at Caltech with Dr. Olivier Doré.</p>
+        <p>I study physics at the University of Arizona with a minor in mathematics, and I will continue in the Arizona Cosmology Lab as a postbaccalaureate research assistant after graduating in December 2026. I work with Prof. Tim Eifler on cosmology and with Dr. Chi-kwan Chan on data tools for Event Horizon Telescope simulations. My recent first-author paper tests when standard baryon acoustic oscillation reconstruction still improves distance measurements for galaxy samples with SPHEREx-like photometric redshift errors.</p>
+        <p>I also work as a quantitative researcher and systematic trader at Qrigin Capital, where I build forecasting models, market simulators, and live monitoring systems for digital-asset markets.</p>
+        <p>Before Arizona, I studied physics and mathematics at Duke University and conducted research with Prof. Michael Troxel and Prof. Daniel Scolnic. In 2024 I spent a summer working with the SPHEREx team at Caltech under Dr. Olivier Doré.</p>
 
         <div class="paths">
           {homePaths.map((path) => (
@@ -90,7 +90,23 @@ const links = [
         <h2 class="rule-heading" id="news-heading">News</h2>
         <ul class="dated-list">
           {news.map((item) => (
-            <li><span class="date-block">{item.date}</span><span>{item.text}</span></li>
+            <li>
+              <span class="date-block">{item.date}</span>
+              <span>
+                {item.text}
+                {item.links && item.links.length > 0 && (
+                  <>
+                    {' '}
+                    ({item.links.map((link, index) => (
+                      <>
+                        {index > 0 && ' · '}
+                        <a href={link.href} target={link.external ? '_blank' : undefined} rel={link.external ? 'noopener' : undefined}>{link.label}</a>
+                      </>
+                    ))})
+                  </>
+                )}
+              </span>
+            </li>
           ))}
         </ul>
       </section>

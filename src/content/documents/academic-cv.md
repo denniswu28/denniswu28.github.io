@@ -2,10 +2,10 @@
 id: document-academic-cv
 slug: academic-cv
 title: Academic curriculum vitae
-summary: Research, publications, talks, education, teaching, service and awards.
+summary: Four-page curriculum vitae covering education, cosmology research, publications, software, talks, teaching, and awards.
 status: published
 publishedAt: 2026-07-15
-updatedAt: 2026-07-15
+updatedAt: 2026-12-01
 relatedIds: []
 externalLinks: []
 documentType: academic-cv
@@ -14,4 +14,4 @@ preview: true
 previewUrl: /files/Wu,%20Tianrui_CV.pdf
 ---
 
-The CV preserves the complete formal academic history behind the Academic Research page.
+The four-page curriculum vitae preserves the complete formal academic record behind the Research page.

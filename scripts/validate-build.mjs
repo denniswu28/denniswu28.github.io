@@ -6,6 +6,7 @@ const required = [
   'index.html',
   'quant/index.html',
   'academic/index.html',
+  'academic/publications/bao-reconstruction-photo-z/index.html',
   'academic/publications/openuniverse2024/index.html',
   'academic/publications/jwst-validates-hst/index.html',
   'lab/index.html',
@@ -13,6 +14,7 @@ const required = [
   'portfolio/index.html',
   'portfolio/small-account-equities-2025/index.html',
   'blog/index.html',
+  'blog/physics/bao-reconstruction-photo-z/index.html',
   'blog/quant-research/reading-execution-evidence/index.html',
   'blog/physics/shared-simulated-skies/index.html',
   'favicon.svg',
@@ -80,7 +82,7 @@ for (const quantFeature of ['id="experience"', 'id="independent-projects"', 'top
 
 const htmlFiles = files.filter((file) => file.endsWith('.html'));
 const researchHtml = fs.readFileSync(path.join(root, 'academic', 'index.html'), 'utf8');
-for (const researchFeature of ['id="arizona-bao"', 'id="caltech-spherex"', 'id="duke-surveys"', 'id="publications"', 'id="education"', 'id="recognition"', 'Manuscript in preparation', 'photorecon']) {
+for (const researchFeature of ['id="arizona-bao"', 'id="caltech-spherex"', 'id="duke-surveys"', 'id="publications"', 'id="education"', 'id="recognition"', 'Manuscript in preparation', 'photo-bao']) {
   if (!researchHtml.includes(researchFeature)) throw new Error(`Missing research page content: ${researchFeature}`);
 }
 // Plain-style guard: no em dashes or semicolons in the visitor-facing prose of the main pages.

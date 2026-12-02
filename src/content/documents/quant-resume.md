@@ -2,10 +2,10 @@
 id: document-quant-resume
 slug: quant-resume
 title: Quantitative research resume
-summary: Experience, systems, selected results, education and technical skills.
+summary: One-page December 2026 resume covering quantitative trading experience, research projects, and technical skills.
 status: published
 publishedAt: 2026-07-15
-updatedAt: 2026-07-16
+updatedAt: 2026-12-01
 relatedIds: []
 externalLinks: []
 documentType: quant-resume
@@ -14,4 +14,4 @@ preview: true
 previewUrl: /files/Wu,%20Tianrui_Resume_v2.pdf
 ---
 
-The resume is the concise formal record supporting the Quant Profile.
+The one-page resume is the concise formal record behind the Quantitative Research page.

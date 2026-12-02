@@ -11,7 +11,7 @@ const theses = sortNewest(filterPublished(await getCollection('theses')));
   <div class="shell"><PageIntro eyebrow="Historical decisions" title="Investment Portfolio" description="Historical investment theses, position changes, outcomes, and postmortems." /></div>
   <section class="section">
     <div class="shell">
-      <div class="notice"><strong>Disclosure:</strong> Historical research is not a current recommendation. Records will use delayed publication, closed positions, redacted sizes, or percentage weights.</div>
+      <div class="notice"><strong>Disclosure:</strong> Historical research is not a current recommendation. Records use delayed publication, closed positions, redacted sizes, or percentage weights.</div>
       {theses.length > 0 ? (
         <div class="post-list" style="margin-top: 28px">
           {theses.map((thesis) => <a class="post-row" href={`/portfolio/${thesis.data.slug}/`}><span class="date-block">{thesis.data.thesisDate.toLocaleDateString('en-US', { year: 'numeric', month: 'short', timeZone: 'UTC' })}</span><div><h2>{thesis.data.title}</h2><p>{thesis.data.summary}</p></div><span class="text-link">Case study →</span></a>)}

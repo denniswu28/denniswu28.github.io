@@ -32,7 +32,7 @@ describe('public site content', () => {
 
   it('lists news newest first', () => {
     expect(news.length).toBeGreaterThan(2);
-    expect(news[0].date).toBe('Oct 2026');
+    expect(news[0].date).toBe('Dec 2026');
   });
 
   it('does not restore removed interface copy', () => {

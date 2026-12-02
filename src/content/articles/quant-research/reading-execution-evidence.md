@@ -34,7 +34,7 @@ An execution chart becomes misleading when a familiar label is attached to data 
 
 ## What the artifact supports
 
-The completed export contains 31 daily strategy returns from October 15 through November 14, 2025. Compounding those values from a zero-percent baseline produces the relative-return path shown in Experiment 01. The exact daily sequence remains visible as a faint trace; a five-day exponential moving average is a display aid rather than a replacement for the observations.
+The stored export contains 31 daily strategy returns from October 15 through November 14, 2025. Compounding those values from a zero-percent baseline produces the relative-return path shown in Experiment 01. The exact daily sequence remains visible as a faint trace; a five-day exponential moving average is a display aid rather than a replacement for the observations.
 
 The aggregate record also contains mean signed slippage against a stored one-second TWAP reference. The selected run reports 3.2172 basis points, while the matched reference run reports 0.8791 basis points. Subtracting the two stored endpoints gives a 2.3381 basis-point gap.
 

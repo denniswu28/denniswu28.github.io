@@ -32,10 +32,10 @@ parameters:
 metrics:
   - label: Market-making observations
     value: "120"
-    definition: Daily sanitized return observations in the committed artifact.
+    definition: Daily sanitized return observations in the stored dataset.
   - label: Execution observations
     value: "31"
-    definition: Daily VWAP-relative returns in the completed execution export.
+    definition: Daily VWAP-relative returns in the stored execution export.
   - label: Selected mean vs TWAP
     value: "+3.2172 bps"
     definition: Mean signed daily execution slippage; positive is favorable.
@@ -48,7 +48,7 @@ metrics:
   - label: 20% BTC maximum drawdown
     value: "-2.4%"
     definition: Maximum close-to-close drawdown of the modeled 20% BTC plus 80% cash path in the same window.
-results: The revised panels expose equations, architecture, measured endpoints, and reproducible scenario assumptions while keeping proprietary features, parameters, and positions private.
+results: The panels expose equations, architecture, measured endpoints, and reproducible scenario assumptions while keeping proprietary features, parameters, and positions private.
 limitations:
   - The artifact does not include an arrival-price series for implementation shortfall.
   - The artifact does not include the market-volume path required for a true VWAP benchmark.
@@ -60,4 +60,4 @@ freshness: historical
 lastUpdated: 2026-07-15
 ---
 
-The useful unit of evidence is not a performance number by itself. It is a traceable chain from question to data, method, result, and limitation. This experiment now distinguishes four evidence classes on the page: observed artifacts, published reference methods, illustrative validation targets, and explicit counterfactuals.
+The useful unit of evidence is not a performance number by itself. It is a traceable chain from question to data, method, result, and limitation. This experiment separates four classes of evidence: observed records, published reference methods, illustrative validation targets, and explicit counterfactuals.
